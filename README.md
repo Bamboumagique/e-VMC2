@@ -17,7 +17,15 @@ Cahier des charges:
 -Compatible Home Assistant
 -Avoir une filtration de type HEPA
 -Double flux
--Consomation inferieure à 100w/h
--Mesure physique en temps réel (rendement echangeur, PM1, PM2.5, humidité, température, débit)
+-Consommation inférieure à 100w/h
+-Mesure physique en temps réel (rendement échangeur, PM1, PM2.5, humidité, température, débit)
 -Débit calculé pour un volume de 250 à 300m3/h
+-Fabrication facile
 
+Outillage nécessaire
+La fabrication de cette VMC peut se faire avec les outils de monsieur tout le monde:
+
+-Scie circulaire
+-Scie sauteuse
+-Affleureuse
+-Imprimante 3d 350x350mm minimum
