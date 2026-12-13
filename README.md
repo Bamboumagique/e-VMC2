@@ -30,7 +30,7 @@ La fabrication de cette VMC peut se faire avec les outils de monsieur tout le mo
 -Imprimante 3d 350x350mm minimum  
 
 
-**Organisation des fichiers 3d**  
+**Organisation des fichiers 3d:**  
 Pour des raisons de taille, il existe plusieurs fichier STEP. Chaque fichier STEP concerne un sous ensemble qui forme l’ensemble.  
   Dénomination des fichiers:  
   Ensemble: 0 Dénomination  
@@ -50,5 +50,5 @@ Pour des raisons de taille, il existe plusieurs fichier STEP. Chaque fichier STE
 
 
 
-  **License**  
+  **License:**  
   Ce projet se veut opensource et non commercial. Aucune personne n'est autorisé à faire commerce sans mon autorisation écrite.
