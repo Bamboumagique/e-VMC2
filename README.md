@@ -12,7 +12,12 @@ Le modèle existant n'a pas encore été mis en fabrication. les caractéristiqu
 
 
 Cahier des charges:
+
 -Réparabilité
 -Compatible Home Assistant
 -Avoir une filtration de type HEPA
--
+-Double flux
+-Consomation inferieure à 100w/h
+-Mesure physique en temps réel (rendement echangeur, PM1, PM2.5, humidité, température, débit)
+-Débit calculé pour un volume de 250 à 300m3/h
+
