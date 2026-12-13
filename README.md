@@ -9,7 +9,6 @@ Le modèle existant n'a pas encore été mis en fabrication. les caractéristiqu
 
 
 **Cahier des charges:**
-
 -Réparabilité
 -Compatible Home Assistant
 -Avoir une filtration de type HEPA
@@ -22,7 +21,6 @@ Le modèle existant n'a pas encore été mis en fabrication. les caractéristiqu
 -Prix de fabrication inférieur à 1500€
 
 **Outillage nécessaire:**
-
 La fabrication de cette VMC peut se faire avec les outils de monsieur tout le monde:
 
 -Scie circulaire
@@ -31,8 +29,7 @@ La fabrication de cette VMC peut se faire avec les outils de monsieur tout le mo
 -Imprimante 3d 350x350mm minimum
 
 
-**Organisation des fichier 3d**
-
+**Organisation des fichiers 3d**
 Pour des raisons de taille, il existe plusieurs fichier STEP. Chaque fichier STEP concerne un sous ensemble qui forme l’ensemble.
 
   Dénomination des fichiers:
@@ -46,7 +43,12 @@ Pour des raisons de taille, il existe plusieurs fichier STEP. Chaque fichier STE
 
   avec pour lettre:
   I: Impression
-  E: Equipement
+  E: Équipement
   F: Fabrication (tôle plié, profilé Alu, toutes pièces n'étant pas imprimable et nécessitant des outils pour etre fabriqué)
   Q: Quincaillerie (sur ce dernier, certaines quincaillerie peuvent ne pas avoir la bonne dénomination)
-  
+
+
+
+
+  **License**
+  Ce projet se veut opensource et non commercial. Aucune personne n'est autorisé à faire commerce sans mon autorisation écrite.
