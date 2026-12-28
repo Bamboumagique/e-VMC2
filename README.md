@@ -7,7 +7,7 @@ Personal double flux HVAC
 Le prix des VMC est selon moi trop cher pour le peu de service proposé. J'ai donc décider de concevoir ma propre VMC. 
 Le modèle existant n'a pas encore été mis en fabrication. les caractéristiques ne sont que théorique et devrons être validées lors de la phase de fabrication.  
 
-<img width="452" height="522" alt="image" src="https://github.com/user-attachments/assets/81fe950c-a25b-49d6-b9ed-634371600a26" />  
+<img width="452" height="522" alt="image" src="https://github.com/user-attachments/assets/81fe950c-a25b-49d6-b9ed-634371600a26" />
 <img width="389" height="295" alt="image" src="https://github.com/user-attachments/assets/925e2211-dc82-4baf-9244-ca2e12ada74c" />  
 <img width="585" height="609" alt="image" src="https://github.com/user-attachments/assets/4717c108-a29c-41cb-a370-701c65dd44d8" />
 
